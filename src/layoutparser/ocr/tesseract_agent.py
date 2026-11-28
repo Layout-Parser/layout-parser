@@ -96,6 +96,7 @@ class TesseractAgent(BaseOCRAgent):
             encoding="utf-8",
             sep="\t",
             converters={"text": str},
+            keep_default_na=False,
         )
         return res
 
